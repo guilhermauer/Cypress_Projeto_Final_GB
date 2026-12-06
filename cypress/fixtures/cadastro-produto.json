@@ -1,0 +1,21 @@
+{
+  "produtoValido": {
+    "nome": "Teclado ergonomico",
+    "sku": "TEC-TESTE-001",
+    "categoria": "Informática",
+    "fornecedor": "Fornecedor de teste",
+    "quantidade": "12",
+    "estoqueMinimo": "4",
+    "preco": "125.50",
+    "localizacao": "Corredor D - Prateleira 2"
+  },
+  "produtoSkuDuplicado": {
+    "nome": "Mouse ergonomico",
+    "categoria": "Eletrônicos",
+    "fornecedor": "Outro fornecedor",
+    "quantidade": "8",
+    "estoqueMinimo": "2",
+    "preco": "99.90",
+    "localizacao": "Corredor F - Prateleira 1"
+  }
+}

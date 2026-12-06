@@ -1,0 +1,12 @@
+{
+  "produtoEditado": {
+    "nome": "Teclado mecanico",
+    "sku": "TEC-TESTE-002",
+    "categoria": "Eletrônicos",
+    "fornecedor": "Novo fornecedor",
+    "quantidade": "20",
+    "estoqueMinimo": "6",
+    "preco": "249.90",
+    "localizacao": "Corredor E - Prateleira 3"
+  }
+}

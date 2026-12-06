@@ -1,0 +1,20 @@
+{
+  "usuarioValido": {
+    "email": "admin@stockflow.com",
+    "senha": "123456"
+  },
+  "usuarioSenhaIncorreta": {
+    "email": "admin@stockflow.com",
+    "senha": "123457"
+  },
+  "usuarioEmailIncorreto": {
+    "email": "admin@stockflo.com",
+    "senha": "123456"
+  },
+  "usuarioEmailESenhaIncorretos": {
+    "email": "admin@stockflor.com",
+    "senha": "123459"
+  },
+  "emailParaValidarSenhaObrigatoria": "teste@test.com",
+  "mensagemErroLogin": "E-mail ou senha inválidos."
+}
