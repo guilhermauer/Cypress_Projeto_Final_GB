@@ -4,6 +4,7 @@ class ConsultaEstoquePage {
     cy.get('[data-cy="nav-inventory"]').click()
     cy.get('[data-cy="inventory-search"]').clear().type(sku)
   }
+  
   //Valida se o produto exibido no estoque corresponde aos dados fornecidos
   validarProduto(produto) {
     cy.get('[data-cy="product-row"]').should('have.length', 1)

@@ -6,7 +6,7 @@ class VisaoGeralPage {
       .find('h2')
       .should('have.text', 'Visão geral')
 
-    // Valida se o item de navegação do dashboard está ativo
+    // Valida se o item de navegação do dashboard está ativo na tela de visão geral
     cy.get('[data-cy="nav-dashboard"]').should('have.class', 'active')
     // Valida se o formulário de login não está visível
     cy.get('[data-cy="login-form"]').should('not.be.visible')

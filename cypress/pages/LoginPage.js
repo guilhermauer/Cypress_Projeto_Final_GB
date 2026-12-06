@@ -4,7 +4,7 @@ class LoginPage {
     cy.get('[data-cy="login-email"]').clear().type(email)
   }
 
-  //Clica no botão de login
+  //Clica no botão de login para entrar no sistema
   botaoLogin() {
     cy.get('[data-cy="login-submit"]').click()
   }

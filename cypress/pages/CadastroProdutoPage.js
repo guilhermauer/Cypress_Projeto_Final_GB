@@ -6,6 +6,7 @@ class CadastroProdutoPage {
       .should('be.visible')
       .and('have.text', 'Cadastro de produto')
   }
+  
   // Preenche o formulário de cadastro de produto com os dados fornecidos
   preencherProduto(produto) {
     cy.get('[data-cy="product-name"]').clear().type(produto.nome)
